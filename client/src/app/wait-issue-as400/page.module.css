@@ -1,0 +1,133 @@
+/* wait-issue-as400/page.module.css */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+/* Table Styles */
+.tableContainer {
+    background: #1a1b1e;
+    border: 1px solid #27272a;
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 24px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    background: #27272a;
+    color: #a1a1aa;
+    font-weight: 600;
+    text-align: left;
+    padding: 16px 24px;
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+.table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid #27272a;
+    color: #fff;
+    font-size: 0.95rem;
+    white-space: nowrap;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.table tr:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.loading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #a1a1aa;
+}
+
+.error {
+    padding: 16px;
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    border-radius: 8px;
+}
+
+.spin {
+    animation: spin 1s linear infinite;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ff3366;
+    border-top-color: transparent;
+    border-radius: 50%;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.issueButton {
+    background: #10b981;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.issueButton:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+.issueButton:active {
+    transform: translateY(0);
+}
+
+.stickyActionHeader {
+    position: sticky;
+    right: 0;
+    background: #27272a !important;
+    /* Match header background */
+    z-index: 10;
+    border-left: 1px solid #3f3f46;
+}
+
+.stickyActionCell {
+    position: sticky;
+    right: 0;
+    background: #1a1b1e;
+    /* Match row background */
+    z-index: 5;
+    border-left: 1px solid #3f3f46;
+}
+
+.table tr:hover .stickyActionCell {
+    background: #222329;
+    /* Match hover color */
+}
